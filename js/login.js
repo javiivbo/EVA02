@@ -1,4 +1,4 @@
-// RUTA GIT: 
+// RUTA GIT: https://github.com/javiivbo/EVA02.git
 
 let boton = document.getElementById("btnIngresar")
 const contenedorErrores = document.getElementById("errores");
